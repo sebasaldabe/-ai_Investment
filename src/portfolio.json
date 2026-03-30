@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "ultima_actualizacion": "2026-03-30",
+    "valor_total_ars": 7088763,
+    "pnl_day_pct": -0.10,
+    "pnl_day_ars": -7168,
+    "pnl_open_pct": 0.33,
+    "pnl_open_ars": 23500,
+    "moneda_base": "ARS",
+    "timezone": "America/Argentina/Buenos_Aires"
+  },
+  "disponibilidades": {
+    "ARS": {
+      "unidades": -13312,
+      "moneda": "ARS"
+    },
+    "USD": {
+      "unidades": 15.39,
+      "ppc": 1406,
+      "moneda": "USD"
+    },
+    "USD_CV_EX": {
+      "unidades": 4.58,
+      "ppc": 1406,
+      "moneda": "USD"
+    }
+  },
+  "posiciones": [
+    {
+      "ticker": "S31G6",
+      "nombre": "Bono AR S31G6",
+      "tipo": "bono_arg",
+      "mercado": "BYMA",
+      "unidades": 2546770,
+      "ppc": 110.4,
+      "precio_actual": 113.9,
+      "valor_ars": 2906883,
+      "pnl_open_pct": null,
+      "pnl_open_ars": null,
+      "notas": "Precio por lámina de $100. Skipear en price fetcher."
+    },
+    {
+      "ticker": "MELI",
+      "nombre": "MercadoLibre Inc",
+      "tipo": "cedear",
+      "mercado": "NYSE",
+      "ticker_yfinance": "MELI",
+      "unidades": 65,
+      "ppc": 21676,
+      "precio_actual": 19890,
+      "valor_ars": 1281800,
+      "pnl_open_pct": -8.24,
+      "pnl_open_ars": -116120
+    },
+    {
+      "ticker": "NU",
+      "nombre": "Nu Holdings Ltd",
+      "tipo": "cedear",
+      "mercado": "NYSE",
+      "ticker_yfinance": "NU",
+      "unidades": 132,
+      "ppc": 10717,
+      "precio_actual": 10020,
+      "valor_ars": 1327920,
+      "pnl_open_pct": -6.50,
+      "pnl_open_ars": -91953
+    },
+    {
+      "ticker": "XLE",
+      "nombre": "Energy Select Sector SPDR Fund",
+      "tipo": "cedear",
+      "mercado": "NYSE",
+      "ticker_yfinance": "XLE",
+      "unidades": 34,
+      "ppc": 41865,
+      "precio_actual": 46040,
+      "valor_ars": 1572160,
+      "pnl_open_pct": 9.97,
+      "pnl_open_ars": 141953
+    }
+  ],
+  "watchlist": {
+    "acciones_arg": ["GGAL", "BMA", "PAMP", "YPFD", "TXAR", "ALUA"],
+    "acciones_usa": ["NVDA", "TSLA", "PLTR", "AMZN", "GOOGL", "MSFT", "AAPL"],
+    "crypto": ["BTC-USD", "ETH-USD", "SOL-USD"],
+    "etfs": ["SPY", "QQQ", "XLE", "XLF", "XLK"]
+  },
+  "categorias_noticias": [
+    "Tecnología",
+    "AI",
+    "Consumo Masivo",
+    "Energía",
+    "ETFs",
+    "Finanzas"
+  ]
+}
